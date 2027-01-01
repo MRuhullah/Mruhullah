@@ -24,12 +24,29 @@ something actually runs.
 
 <p align="center"><img src="contents.svg" alt="Contents" width="600"></p>
 
-<table align="center">
-  <tr><td>I.</td><td><em>In which our hero writes a first line</em></td><td>done</td></tr>
-  <tr><td>II.</td><td><em>The Bug That Would Not Die</em></td><td>survived</td></tr>
-  <tr><td>III.</td><td><em>Building Things That Matter</em></td><td>writing</td></tr>
-  <tr><td>IV.</td><td><em>The Chapters Yet Unwritten</em></td><td>next</td></tr>
-</table>
+ <p align="center">
+<sub>CHAPTER I</sub><br>
+<em>In which our hero writes a first line</em><br>
+<sub>✓ done</sub>
+</p>
+
+<p align="center">
+<sub>CHAPTER II</sub><br>
+<em>The Bug That Would Not Die</em><br>
+<sub>⚔ survived</sub>
+</p>
+
+<p align="center">
+<sub>CHAPTER III</sub><br>
+<em>Building Things That Matter</em><br>
+<sub>✒ still writing</sub>
+</p>
+
+<p align="center">
+<sub>CHAPTER IV</sub><br>
+<em>The Chapters Yet Unwritten</em><br>
+<sub>⋯ next</sub>
+</p>
 
 <p align="center">❦</p>
 
