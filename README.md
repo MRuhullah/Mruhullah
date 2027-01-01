@@ -1,21 +1,39 @@
-<h1 align="center">THE IDIOT</h1>
-
-<p align="center"><em>a developer's novel by Ruhullah</em></p>
+ <p align="center"><img src="title.svg" alt="The Idiot, a developer's novel by Ruhullah" width="600"></p>
 
 <p align="center">❦</p>
 
-## Contents
-
-```text
-I.   In which our hero writes a first line .... done
-II.  The Bug That Would Not Die ............... survived
-III. Building Things That Matter .............. writing
-IV.  The Chapters Yet Unwritten ............... next
-```
+<p align="center"><em>"He did not know it could not be done,<br>so he stayed up and tried."</em></p>
 
 <p align="center">❦</p>
 
-<p align="center"><em>Interlude: the chase</em></p>
+<p align="center"><img src="chapter-one.svg" alt="Chapter One" width="600"></p>
+
+<p align="center">
+Our hero is no genius, and has the error messages to prove it.<br>
+But he has one stubborn habit: he comes back the next morning.<br>
+He breaks things, fixes them, and now and then<br>
+something actually runs.
+</p>
+
+<p align="center">
+<strong>Currently writing:</strong> better code, one semicolon at a time<br>
+<strong>Currently studying:</strong> the art of making it clean enough to read twice
+</p>
+
+<p align="center">❦</p>
+
+<p align="center"><img src="contents.svg" alt="Contents" width="600"></p>
+
+<table align="center">
+  <tr><td>I.</td><td><em>In which our hero writes a first line</em></td><td>done</td></tr>
+  <tr><td>II.</td><td><em>The Bug That Would Not Die</em></td><td>survived</td></tr>
+  <tr><td>III.</td><td><em>Building Things That Matter</em></td><td>writing</td></tr>
+  <tr><td>IV.</td><td><em>The Chapters Yet Unwritten</em></td><td>next</td></tr>
+</table>
+
+<p align="center">❦</p>
+
+<p align="center"><img src="interlude.svg" alt="Interlude: the chase" width="600"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRuhullah/MRuhullah/output/pacman-contribution-graph-dark.svg" />
@@ -25,7 +43,7 @@ IV.  The Chapters Yet Unwritten ............... next
 
 <p align="center">❦</p>
 
-<h2 align="center">Languages of the Author</h2>
+<p align="center"><img src="languages.svg" alt="Languages of the Author" width="600"></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,py" alt="C, C++, HTML, CSS, JavaScript, and Python" />
@@ -33,6 +51,10 @@ IV.  The Chapters Yet Unwritten ............... next
 
 <p align="center">❦</p>
 
-<h2 align="center">Letters to the Author</h2>
+<p align="center"><img src="letters.svg" alt="Letters to the Author" width="600"></p>
+
+<p align="center">Ideas, corrections and fellow idiots are welcome.</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/qazi-muhammad-ateeb-233375366/">LinkedIn</a></p>
+
+<p align="center"><em>To be continued...</em></p>
