@@ -24,29 +24,16 @@ something actually runs.
 
 <p align="center"><img src="contents.svg" alt="Contents" width="600"></p>
 
- <p align="center">
-<sub>CHAPTER I</sub><br>
-<em>In which our hero writes a first line</em><br>
-<sub>✓ done</sub>
-</p>
+ 
+ <div align="center">
 
-<p align="center">
-<sub>CHAPTER II</sub><br>
-<em>The Bug That Would Not Die</em><br>
-<sub>⚔ survived</sub>
-</p>
+<em><b>Chapter 1:</b> In Which Our Hero Writes First Line</em> . . . . . . . . . . ✓ done
 
-<p align="center">
-<sub>CHAPTER III</sub><br>
-<em>Building Things That Matter</em><br>
-<sub>✒ still writing</sub>
-</p>
+<em><b>Chapter 2:</b> The Bug That Would Not Die</em> . . . . . . . . . . . ⚔ survived
 
-<p align="center">
-<sub>CHAPTER IV</sub><br>
-<em>The Chapters Yet Unwritten</em><br>
-<sub>⋯ next</sub>
-</p>
+<em><b>Chapter 3:</b> Building Things That Matter</em> . . . . . . . . . . ✒ still writing
+
+</div>
 
 <p align="center">❦</p>
 
